@@ -1,0 +1,37 @@
+# 原始数据（太大，且包含未授权分发的文件）
+原始文本数据/
+
+# 明文知识库（发布用加密版本）
+knowledge/
+
+# 开发过程中的中间文件
+outputs/
+文本素材/
+__pycache__/
+*.pyc
+
+# 方案设计文档
+方案设计/
+
+# 开发脚本
+check_files.py
+parse_docs.py
+extract_knowledge.py
+verify_extract.py
+verify_encryption.py
+encrypt_knowledge.py
+generate_draft.py
+check_consistency.py
+test_encrypted_engine.py
+
+# 开发版Skill（发布用test版本）
+V1-legalandcompliancedrftskill/
+
+# 示范产出（大文件）
+AI生成物企业合规内部指引_完整版.md
+生物技术出口合规指引_完整版.md
+
+# 系统文件
+.claude/
+.DS_Store
+Thumbs.db

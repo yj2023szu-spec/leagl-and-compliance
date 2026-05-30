@@ -1,0 +1,2 @@
+AES-256-GCM加密。解密需要COMPLIANCE_SKILL_KEY环境变量。
+开发环境可设: $env:COMPLIANCE_SKILL_KEY='dev-key-compliance-drafting-2026'
